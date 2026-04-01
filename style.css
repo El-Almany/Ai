@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #020c1b;
+  color: #ccd6f6;
+  overflow-x: hidden;
+}
+
+header {
+  background: linear-gradient(135deg, #001d3d 0%, #003566 100%);
+  border-bottom: 2px solid #00d4ff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header h1 {
+  font-size: 35px;
+  color: #00d4ff;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.container { padding: 40px 20px; }
+
+h2 {
+  text-align: center;
+  color: #00d4ff;
+  margin-bottom: 30px;
+}
+
+/* السلايدر */
+.slider {
+  overflow: hidden;
+  padding-bottom: 40px;
+}
+
+.track {
+  display: flex;
+  gap: 15px;
+  animation: move-rtl 15s ease-in-out infinite alternate;
+}
+
+.track video {
+  width: 250px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.track video:hover {
+  border-color: #00d4ff;
+  transform: scale(1.02);
+}
+
+@keyframes move-rtl {
+  from { transform: translateX(0); }
+  to { transform: translateX(300px); }
+}
+
+/* الكروت */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #112240;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid #1d3557;
+}
+
+.price {
+  font-size: 24px;
+  color: #64ffda;
+  margin: 10px 0;
+}
+
+.btn {
+  padding: 10px 25px;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* تصغير أيقونة الواتساب */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #25D366;
+  width: 50px; /* حجم مصغر */
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.whatsapp-float img {
+  width: 30px;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal video { max-width: 90%; max-height: 80vh; border-radius: 10px; }
+
+.close-modal {
+  position: absolute;
+  top: 20px; right: 30px;
+  font-size: 40px; color: white; cursor: pointer;
+}
+
+footer { text-align: center; padding: 20px; background: #010811; margin-top: 40px; }
